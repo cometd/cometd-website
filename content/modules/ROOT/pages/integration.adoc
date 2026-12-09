@@ -1,0 +1,35 @@
+= Integration
+:page-description: The published framework integration overview, with a route to the current reference.
+:page-section: CometD project
+:page-source-date: 2015-12-13
+:page-source-url: https://cometd.org/integration/
+
+NOTE: This overview was last updated in 2015. Its framework and JDK compatibility statements are historical; consult the https://docs.cometd.org/current/reference/[current reference manual] for current integration requirements.
+
+== CometD Integration with other frameworks
+
+
+
+image::source/2a99327b2c5eae42418fdc4c4a29f2bf6ab32b9dab34f81a7fd46b8675a7c99a.jpg[Interlocking gears]
+
+The CometD libraries integrate nicely with other frameworks&#46;
+
+
+
+The CometD JavaScript library implements link:https://en.wikipedia.org/wiki/Asynchronous_module_definition[AMD] and integrates with the link:https://dojotoolkit.org/[Dojo Toolkit], with link:https://jquery.com/[jQuery] and with link:https://angularjs.org/[AngularJS]&#46;
+
+
+
+CometD uses the services and facilities provided by such frameworks to perform HTTP requests and integrates with the framework lifecycle so that the usage of CometD JavaScript library becomes natural within the framework&#46;
+
+
+
+The CometD Java __client__ library can be used in Java applications &#40;for example for server&#45;to&#45;server communication) and in recent versions of Android &#40;that support JDK 7)&#46;
+
+
+
+The CometD Java __server__ library integrates seamlessly with the link:https://spring.io[Spring Framework]&#46;
+
+
+
+Learn more about CometD services integration in the link:https://docs.cometd.org/current/reference/#_java_server_services[reference manual]&#46;

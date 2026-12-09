@@ -1,0 +1,9 @@
+{
+  "name": "cometd-website",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "@antora/cli": "3.2.3",
+    "@antora/site-generator": "3.2.3"
+  }
+}

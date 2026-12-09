@@ -1,0 +1,10 @@
+= Test
+:page-description: An unlisted legacy WordPress test page, preserved at its original address.
+:page-section: Legacy page
+:page-source-date: 2022-04-30
+:page-source-url: https://cometd.org/test/
+:page-robots: noindex, follow
+
+NOTE: This is a legacy WordPress placeholder, preserved at its original address. It is not project news or documentation.
+
+Test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test test&#46;

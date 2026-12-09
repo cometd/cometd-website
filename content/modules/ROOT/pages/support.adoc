@@ -1,0 +1,49 @@
+= Support
+:page-description: Expert help from Webtide and end-of-life binary support through its partners.
+:page-section: CometD project
+:page-source-date: 2026-01-09
+:page-source-url: https://cometd.org/support/
+
+== CometD Support
+
+
+
+image::source/2cc2a51e6589a7e8f427294581d951d1b7942af4d0f4479b2fa13e689c92f4af.jpg[Ironwork]
+
+CometD development is sponsored by link:https://webtide.com[Webtide], for both active and end&#45;of&#45;life CometD versions&#46; link:https://webtide.com/contact/[Contact us]&#46;
+
+
+
+Please report CometD security issues to link:mailto:security@webtide.com[security@webtide&#46;com]&#46;
+
+
+
+If you need a CometD expert to answer your questions, help you in development, design with you the clustering of your application, tune CometD for maximum performance, then Webtide’s team can help&#46;
+
+
+
+You focus on your business, Webtide’s team focuses on getting you up to speed with CometD&#46;
+
+
+
+== End&#45;Of&#45;Life Binary Support
+
+
+
+If your project depends on an end&#45;of&#45;life CometD version, you can also obtain binary artifacts for end&#45;of&#45;life CometD versions through Webtide partners&#46;
+
+
+
+Access to end&#45;of&#45;life CometD versions ensures that your project is covered when a CVE is reported and fixed in end&#45;of&#45;life CometD versions&#46;
+
+
+
+Webtide has partnered with the following companies &#40;click on the logos to go to their product pages)&#46;
+
+
+
+image::source/b27986127b362d5c43178e7c80f230562fac4965e39ea0ffddb89119b387f710.svg[HeroDevs end&#45;of&#45;life support,link=https://www.herodevs.com/support/nes-for-jetty]
+
+
+
+image::source/2e6f35323e0a213f6b3cd7d2b57e141b9900716eefd096a9b7e4f58c0f980d89.svg[TuxCare CometD end&#45;of&#45;life support,link=https://tuxcare.com/endless-lifecycle-support/cometd-eol-support/]

@@ -1,0 +1,10 @@
+= Hello world!
+:page-description: The unlisted WordPress starter post, preserved at its original address.
+:page-section: Legacy page
+:page-source-date: 2022-07-25
+:page-source-url: https://cometd.org/hello-world/
+:page-robots: noindex, follow
+
+NOTE: This is a legacy WordPress placeholder, preserved at its original address. It is not project news or documentation.
+
+Welcome to WordPress&#46; This is your first post&#46; Edit or delete it, then start writing&#33;

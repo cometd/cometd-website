@@ -1,0 +1,20 @@
+site:
+  title: CometD
+  start_page: ROOT::index.adoc
+content:
+  sources:
+  - url: .
+    branches: HEAD
+    start_path: content
+ui:
+  bundle:
+    url: ./target/ui-bundle.zip
+    snapshot: true
+urls:
+  html_extension_style: indexify
+asciidoc:
+  attributes:
+    idprefix: ''
+    idseparator: '-'
+output:
+  dir: ./target/site

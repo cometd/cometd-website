@@ -1,0 +1,41 @@
+= Clustering
+:page-description: Scale across nodes with Oort, Seti, distributed objects, and services.
+:page-section: CometD project
+:page-source-date: 2015-12-13
+:page-source-url: https://cometd.org/clustering/
+
+== CometD Clustering
+
+
+
+image::source/7eba39decd2867fb27a77fe79c41dad946435f48a5c7b555a135de2236ab54bd.jpg[Data center]
+
+CometD provides a scalability clustering solution called link:https://docs.cometd.org/current/reference/#_java_oort[Oort]&#46;
+
+
+
+Oort allows the server application to be split among multiple nodes, with different clients connecting to different nodes&#46;
+
+
+
+Oort interconnects the nodes so that Publish&#45;Subscribe messaging works out of the box&#46; This allows a publisher connected to a server to seamlessly broadcast messages to subscribers connected to different servers&#46;
+
+
+
+For clustered Peer&#45;to&#45;Peer messaging, CometD provides link:https://docs.cometd.org/current/reference/#_java_oort_seti[Seti]&#46; Seti allows a sender to send a direct message to the receiver, wherever it is located in the cluster&#46;
+
+
+
+Building on top of Oort and Seti, CometD also provides link:https://docs.cometd.org/current/reference/#_java_oort_objects[distributed objects and services]&#46;
+
+
+
+Applications will be able to distribute data and work with naturally distributed data &#40;for example, the number of subscribers to a particular chat room __per node__)&#46;
+
+
+
+Distributed services allow applications to run code on a particular node, where the data resides, rather than pulling the data locally&#46;
+
+
+
+Learn more about the CometD clustering features in the link:https://docs.cometd.org/current/reference/#_java_oort[reference manual]&#46;

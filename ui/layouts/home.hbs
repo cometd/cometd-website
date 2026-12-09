@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head>{{> head}}</head><body class="home">{{> header}}
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy"><p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Java + JavaScript · Bayeux protocol</p><h1 id="hero-title">Messages move.<br><em>Applications connect.</em></h1><p class="hero-description">Highly scalable, clustered web messaging. Connect browsers and applications with CometD’s WebSocket and HTTP-based event routing.</p><div class="actions"><a class="button" href="https://docs.cometd.org/current/reference/#_primer">Get started <span aria-hidden="true">→</span></a><a class="button secondary" href="https://download.cometd.org/">Download CometD <span aria-hidden="true">↗</span></a></div><p class="hero-note">Transport-independent messaging. Libraries in Java and JavaScript.</p></div>
+    <figure class="signal-map" aria-label="Illustration of publish-subscribe messaging: a publisher sends through CometD to three subscribers.">
+      <div class="map-heading"><span>MESSAGE ROUTING</span><span class="map-label">Publish / Subscribe</span></div>
+      <div class="publisher"><span class="terminal-mark" aria-hidden="true">&gt;_</span><span>Publisher<small>Send once.</small></span></div>
+      <div class="signal-line" aria-hidden="true"><span></span></div>
+      <div class="bus"><img src="/wp-content/uploads/2015/12/cometd-logo-fire-100x100.png" width="42" height="42" alt=""><strong>CometD</strong><small>Route the message.</small></div>
+      <div class="fan-out" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="subscribers"><div><span aria-hidden="true">01</span>Browser</div><div><span aria-hidden="true">02</span>Java client</div><div><span aria-hidden="true">03</span>Application</div></div>
+      <figcaption>One publisher. Many subscribers.<span>Illustrative topology</span></figcaption>
+    </figure>
+  </section>
+  <div class="capability-strip"><div class="wrap"><span>WebSocket + HTTP</span><span>Java + JavaScript</span><span>Publish-Subscribe</span><span>Clustered with Oort</span></div></div>
+  <div class="wrap home-content">{{{page.contents}}}</div>
+</main>{{> footer}}</body></html>

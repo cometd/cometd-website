@@ -1,0 +1,31 @@
+= Messaging
+:page-description: Publish-Subscribe, Peer-to-Peer, and Remote-Call messaging for your application.
+:page-section: CometD project
+:page-source-date: 2015-12-28
+:page-source-url: https://cometd.org/messaging/
+
+NOTE: The original overview says “Push-Subscribe” in its opening sentence; it describes Publish-Subscribe below. The original wording is preserved.
+
+== CometD Messaging
+
+
+
+image::source/50118af7470a8a9a05086a9486915840850cafd6ff94f7cb6578c718b3b83df3.jpg[Mailboxes]
+
+The CometD libraries allow your application to send messages in three forms&#58; Push&#45;Subscribe, Peer&#45;to&#45;Peer and Remote&#45;Call&#46;
+
+
+
+With Publish&#45;Subscribe, a message sent by a publisher is broadcast to many subscribers&#46; This is the typical case for chat rooms, for example&#46;
+
+
+
+With Peer&#45;to&#45;Peer, a message is sent by a sender to a specific receiver&#46; This is the typical case for private one&#45;to&#45;one chats, for example&#46;
+
+
+
+With Remote&#45;Call, a “message” is sent by a client to the server to perform a specific action&#46; This is the typical case for creating a new chat room, for example&#46;
+
+
+
+Learn more about the CometD messaging features in the link:https://docs.cometd.org/current/reference/[reference manual]&#46;

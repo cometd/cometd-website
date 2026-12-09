@@ -1,0 +1,77 @@
+= CometD — Highly Scalable Clustered Web Messaging
+:page-layout: home
+:page-description: CometD is a scalable WebSocket and HTTP-based event and message routing bus, with Java and JavaScript libraries, flexible messaging, and clustering.
+
+[.section-intro]
+== One connection. More possibilities.
+
+Choose the messaging pattern your application needs, then scale it across nodes.
+
+[.feature-grid]
+--
+[.feature-card]
+====
+[discrete]
+=== Messaging
+
+One-to-many, one-to-one, or a call to the server. Use Publish-Subscribe, Peer-to-Peer, and Remote-Call to connect your application.
+
+xref:messaging.adoc[Explore messaging →]
+====
+
+[.feature-card]
+====
+[discrete]
+=== Clustering
+
+Distribute data and work across nodes. Oort connects your servers; Seti routes direct messages to clients wherever they connect.
+
+xref:clustering.adoc[Explore clustering →]
+====
+
+[.feature-card]
+====
+[discrete]
+=== Integration
+
+Build with Java and JavaScript libraries and a transport-independent protocol. Find framework integration details in the reference manual.
+
+xref:integration.adoc[Explore integration →]
+====
+--
+
+[.primer-band]
+--
+[.eyebrow]
+From an idea to a working application
+
+[discrete]
+== Start with the CometD primer.
+
+Follow the reference manual to create a working CometD skeleton application.
+
+https://docs.cometd.org/current/reference/#_primer[Open the primer →]
+--
+
+[.resource-grid]
+--
+[.resource-card]
+====
+[discrete]
+=== Built in the open.
+
+Read the source, join a discussion, report an issue, or contribute to the project and its documentation.
+
+xref:community.adoc[Join the community →]
+====
+
+[.resource-card]
+====
+[discrete]
+=== Expertise when you need it.
+
+Webtide sponsors CometD development and provides expert help with application design, development, clustering, and performance.
+
+xref:support.adoc[Find CometD support →]
+====
+--

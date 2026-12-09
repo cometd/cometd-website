@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.cometd</groupId><artifactId>cometd-website</artifactId><version>0.1.0-SNAPSHOT</version><packaging>pom</packaging>
+  <properties>
+    <node.version>v26.14.0</node.version><npm.version>11.21.3</npm.version>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+  <build><plugins>
+    <plugin>
+      <groupId>com.github.eirslett</groupId><artifactId>frontend-maven-plugin</artifactId><version>1.15.1</version>
+      <configuration><installDirectory>${project.build.directory}</installDirectory><nodeVersion>${node.version}</nodeVersion><npmVersion>${npm.version}</npmVersion></configuration>
+      <executions>
+        <execution><id>runtime</id><phase>initialize</phase><goals><goal>install-node-and-npm</goal></goals></execution>
+        <execution><id>locked-packages</id><phase>generate-resources</phase><goals><goal>npm</goal></goals><configuration><arguments>ci --ignore-scripts</arguments></configuration></execution>
+      </executions>
+    </plugin>
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId><artifactId>maven-antrun-plugin</artifactId><version>3.1.0</version>
+      <executions><execution><id>local-ui</id><phase>process-resources</phase><goals><goal>run</goal></goals><configuration><target><zip destfile="${project.build.directory}/ui-bundle.zip" basedir="${project.basedir}/ui"/></target></configuration></execution></executions>
+    </plugin>
+    <plugin>
+      <groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.5.0</version>
+      <executions>
+        <execution><id>content-generate</id><phase>generate-sources</phase><goals><goal>exec</goal></goals><configuration>
+          <executable>${java.home}/bin/java</executable><arguments><argument>tools/Content.java</argument><argument>generate</argument></arguments>
+        </configuration></execution>
+        <execution><id>antora</id><phase>prepare-package</phase><goals><goal>exec</goal></goals><configuration>
+          <executable>${project.build.directory}/node/node</executable>
+          <arguments><argument>node_modules/@antora/cli/bin/antora</argument><argument>--clean</argument><argument>--log-failure-level=warn</argument><argument>antora-playbook.yml</argument></arguments>
+        </configuration></execution>
+        <execution><id>source-assets</id><phase>package</phase><goals><goal>exec</goal></goals><configuration>
+          <executable>${java.home}/bin/java</executable><arguments><argument>tools/Content.java</argument><argument>install-assets</argument></arguments>
+        </configuration></execution>
+        <execution><id>site-checks</id><phase>verify</phase><goals><goal>exec</goal></goals><configuration>
+          <executable>${project.build.directory}/node/node</executable><arguments><argument>--test</argument><argument>tests/site.test.cjs</argument></arguments>
+        </configuration></execution>
+        <execution><id>content-fixtures</id><phase>verify</phase><goals><goal>exec</goal></goals><configuration>
+          <executable>${java.home}/bin/java</executable><arguments><argument>tools/Content.java</argument><argument>test</argument></arguments>
+        </configuration></execution>
+      </executions>
+    </plugin>
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId><artifactId>maven-assembly-plugin</artifactId><version>3.7.1</version>
+      <configuration><descriptors><descriptor>assembly/site.xml</descriptor></descriptors><finalName>cometd-website</finalName><appendAssemblyId>false</appendAssemblyId></configuration>
+      <executions><execution><id>static-site</id><phase>verify</phase><goals><goal>single</goal></goals></execution></executions>
+    </plugin>
+    <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-clean-plugin</artifactId><version>3.4.0</version></plugin>
+  </plugins></build>
+  <profiles><profile><id>preview</id><build><plugins><plugin>
+    <groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId>
+    <executions><execution><id>serve</id><phase>verify</phase><goals><goal>exec</goal></goals><configuration>
+      <executable>${java.home}/bin/java</executable><arguments><argument>tools/Preview.java</argument><argument>target/site</argument><argument>4174</argument></arguments>
+    </configuration></execution></executions>
+  </plugin></plugins></build></profile></profiles>
+</project>

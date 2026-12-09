@@ -1,0 +1,29 @@
+= About
+:page-description: The project, the Bayeux protocol, and the people behind CometD.
+:page-section: CometD project
+:page-source-date: 2022-11-02
+:page-source-url: https://cometd.org/about/
+
+== About CometD
+
+
+
+image::source/3ee7115202191878cbe8b2a024e37807824a20d01095f321dd8575e29add3ab3.jpg[About CometD]
+
+CometD is a scalable WebSocket and HTTP based event and message routing bus&#46;
+
+
+
+CometD makes use of WebSocket and HTTP push technologies known as link:https://en.wikipedia.org/wiki/Comet_(programming)[Comet] &#40;the term __Comet__ was coined by link:https://infrequently.org[Alex Russell] in his post link:https://infrequently.org/2006/03/comet-low-latency-data-for-the-browser/[Comet&#58; Low Latency Data for the Browser]) to provide low&#45;latency data from the server to browsers and client applications&#46;
+
+
+
+CometD defines a transport&#45;independent protocol called link:https://docs.cometd.org/current/reference/#_bayeux[Bayeux], and provides libraries in Java and JavaScript that implement this protocol&#46;
+
+
+
+Applications can use the CometD libraries to write transport&#45;independent applications, and CometD will take care of the transport details&#46;
+
+
+
+link:https://webtide.com[Webtide] sponsors the development and provides commercial support for the CometD project&#46; The CometD experts will be available to you and your team to speed up the development of your applications&#46; link:https://webtide.com/contact/[Contact us]&#46;
